@@ -1,5 +1,7 @@
 # DHL Parcel DE SDK
 
+Maintained by [Przemek Peron](https://github.com/przemekperon).
+
 A PHP SDK for interacting with the DHL Parcel DE Shipping API (Post & Parcel Germany). This package allows you to easily create shipments, print labels, and manage shipments through the DHL API.
 
 [![PHP Version](https://img.shields.io/badge/php-%3E%3D8.0-8892BF.svg)](https://www.php.net/)
